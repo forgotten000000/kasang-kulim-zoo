@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kasang Kulim Zoo | Wisata Keluarga &amp; Edukasi Pekanbaru</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<link rel="stylesheet" href="https://cloudflare.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="leaf-layer" id="leafLayer"></div>
+
+<nav class="navbar">
+  <div class="container nav-flex">
+    <a href="#" class="brand">
+      <div class="brand-icon"><i class="fa-solid fa-paw"></i></div>
+      <div>
+        <span class="brand-title">Kasang Kulim Zoo</span>
+        <span class="brand-sub">Wisata Keluarga • Pekanbaru</span>
+      </div>
+    </a>
+    <button class="btn-wa-nav" onclick="chatWA('Halo Admin Kasang Kulim Zoo 👋 Saya mau tanya info tiket masuk &amp; jam buka hari ini.')">
+      <i class="fa-brands fa-whatsapp"></i> Tanya Admin
+    </button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-card">
+    <div class="pill-badge"><i class="fa-solid fa-tree"></i> BUKA SETIAP HARI • 08.00 – 17.00 WIB</div>
+    <h1>Liburan Seru &amp; Edukatif Bersama Keluarga di <span class="yellow-text">Kasang Kulim Zoo</span></h1>
+    <p class="hero-desc">Kenalkan si kecil dengan beragam satwa, nikmati area piknik yang teduh, serta berbagai wahana permainan keluarga yang ramah di kantong.</p>
+    <div class="gmaps-pill">
+      <span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> 4.2</span>
+      <span>• Diulas 2.930+ Pengunjung di Google Maps</span>
+    </div>
+    <div class="hero-btns">
+      <a href="#tiket" class="btn-yellow"><i class="fa-solid fa-ticket"></i> Cek Harga Tiket</a>
+      <button class="btn-wa-hero" onclick="chatWA('Halo Admin Kasang Kulim Zoo 👋 Saya mau tanya paket kunjungan rombongan sekolah / outing.')">
+        <i class="fa-brands fa-whatsapp"></i> Info Rombongan Sekolah
+      </button>
+    </div>
+  </div>
+</header>
+
+<section id="tiket" class="info-section">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sub-tag">INFORMASI PENGUNJUNG</span>
+      <h2>Tiket Masuk, Wahana &amp; Paket</h2>
+      <p>Pilih kategori di bawah ini untuk melihat rincian tarif dan hubungi admin langsung via WhatsApp.</p>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-kat="semua">Semua Info</button>
+      <button class="tab" data-kat="tiket">Tiket Masuk</button>
+      <button class="tab" data-kat="wahana">Wahana &amp; Fasilitas</button>
+      <button class="tab" data-kat="rombongan">Paket Rombongan</button>
+    </div>
+
+    <div class="grid-cards">
+      <div class="card-item" data-kat="tiket">
+        <span class="ribbon">UTAMA</span>
+        <div class="icon-box"><i class="fa-solid fa-user"></i></div>
+        <h3>Tiket Masuk Dewasa</h3>
+        <p>Akses penuh melihat seluruh koleksi satwa &amp; area piknik teduh di dalam kebun binatang.</p>
+        <div class="price-bar"><span>Tarif / Orang</span><strong>Rp 25.000</strong></div>
+        <button class="btn-wa-card" onclick="tanyaInfo('Tiket Masuk Dewasa (Rp 25.000)')"><i class="fa-brands fa-whatsapp"></i> Tanya / Booking</button>
+      </div>
+
+      <div class="card-item" data-kat="tiket">
+        <div class="icon-box"><i class="fa-solid fa-child-reaching"></i></div>
+        <h3>Tiket Masuk Anak-Anak</h3>
+        <p>Berlaku untuk anak usia 3 tahun ke atas (di bawah 3 tahun gratis masuk area satwa).</p>
+        <div class="price-bar"><span>Tarif / Anak</span><strong>Rp 20.000</strong></div>
+        <button class="btn-wa-card" onclick="tanyaInfo('Tiket Masuk Anak-Anak (Rp 20.000)')"><i class="fa-brands fa-whatsapp"></i> Tanya / Booking</button>
+      </div>
+
+      <div class="card-item" data-kat="wahana">
+        <span class="ribbon">SERU</span>
+        <div class="icon-box"><i class="fa-solid fa-hippo"></i></div>
+        <h3>Wahana Permainan &amp; Satwa</h3>
+        <p>Tersedia naik kuda/gajah, kolam renang anak, kereta mini, dan area memberi makan satwa.</p>
+        <div class="price-bar"><span>Mulai dari</span><strong>Rp 10.000</strong></div>
+        <button class="btn-wa-card" onclick="tanyaInfo('Daftar Wahana Permainan &amp; Satwa')"><i class="fa-brands fa-whatsapp"></i> Cek Tarif Wahana</button>
+      </div>
+
+      <div class="card-item" data-kat="rombongan">
+        <span class="ribbon">SPESIAL</span>
+        <div class="icon-box"><i class="fa-solid fa-bus"></i></div>
+        <h3>Paket Rombongan / Outing Class</h3>
+        <p>Harga khusus untuk rombongan TK, SD, SMP, maupun keluarga besar (minimal 25 orang).</p>
+        <div class="price-bar"><span>Harga Khusus</span><strong>Diskon Grup</strong></div>
+        <button class="btn-wa-card" onclick="tanyaInfo('Paket Rombongan Sekolah / Outing Class')"><i class="fa-brands fa-whatsapp"></i> Minta Penawaran</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="calc-section">
+  <div class="container">
+    <div class="calc-box">
+      <div class="sec-head">
+        <span class="sub-tag">SIMULASI KUNJUNGAN</span>
+        <h2>Hitung Perkiraan Tiket Keluarga</h2>
+      </div>
+      <div class="calc-grid">
+        <div class="qty-row">
+          <span>Dewasa (Rp 25.000)</span>
+          <div class="qty-btn">
+            <button type="button" onclick="ubahTiket('dewasa', -1)">-</button>
+            <input type="number" id="jmlDewasa" value="2" readonly>
+            <button type="button" onclick="ubahTiket('dewasa', 1)">+</button>
+          </div>
+        </div>
+        <div class="qty-row">
+          <span>Anak-Anak (Rp 20.000)</span>
+          <div class="qty-btn">
+            <button type="button" onclick="ubahTiket('anak', -1)">-</button>
+            <input type="number" id="jmlAnak" value="2" readonly>
+            <button type="button" onclick="ubahTiket('anak', 1)">+</button>
+          </div>
+        </div>
+        <div class="total-bar">
+          <span>Estimasi Total Tiket:</span>
+          <strong id="totalTiket">Rp 90.000</strong>
+        </div>
+        <button type="button" class="btn-wa-submit" onclick="kirimEstimasiTiket()">
+          <i class="fa-brands fa-whatsapp"></i> Konfirmasi Kunjungan ke WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <h3>Kasang Kulim Zoo Pekanbaru</h3>
+    <p>Jl. H. Usman, Kubang Jaya, Kec. Siak Hulu, Kabupaten Kampar / Pekanbaru</p>
+    <p class="studio">Demo Website Info Wisata dibuat oleh <strong>Soulmate Web Studio</strong></p>
+  </div>
+</footer>
+
+<button class="float-wa" onclick="chatWA('Halo Admin Kasang Kulim Zoo 👋 Saya mau bertanya seputar tiket masuk &amp; fasilitas.')">
+  <i class="fa-brands fa-whatsapp"></i><span>Chat Admin</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
